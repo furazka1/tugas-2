@@ -13,4 +13,4 @@ function hitungTotalBuku(buku) {
     return totalHargaBuku
 } 
 console.log("TOTAL BELANJA = " + hitungTotalBuku(totalBuku));
-console.log("anda mendapatkan potongan 15%")
+
